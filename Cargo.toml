@@ -80,5 +80,5 @@ single-instance = { version = "0.3", optional = true }
 windows-sys = { version = "0.59", features = ["Win32_UI_WindowsAndMessaging", "Win32_Foundation", "Win32_System_Threading", "Win32_Globalization", "Win32_System_Console"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-gtk = { version = "0.18", optional = true }
+gtk = { version = "0.19", optional = true }
 glib = { version = "0.20", optional = true }
